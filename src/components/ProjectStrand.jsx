@@ -92,7 +92,7 @@ export default function ProjectStrand({ onSelectProject }) {
 
   const handleCardClick = (offset, project) => {
     if (Math.abs(offset) < 0.25) {
-      onSelectProject(project);
+      window.open(project.liveUrl, '_blank', 'noopener,noreferrer');
     } else {
       targetRef.current += offset;
     }
@@ -167,7 +167,9 @@ export default function ProjectStrand({ onSelectProject }) {
 
           <h1
             className="strand-callout-title"
-            onClick={() => onSelectProject(activeProject)}
+            onClick={() =>
+              window.open(activeProject.liveUrl, '_blank', 'noopener,noreferrer')
+            }
           >
             {activeProject.title}
           </h1>
@@ -175,13 +177,14 @@ export default function ProjectStrand({ onSelectProject }) {
           <p className="strand-callout-desc">{activeProject.shortDesc}</p>
 
           <div className="strand-callout-actions font-mono">
-            <button
-              type="button"
-              className="callout-action-btn"
-              onClick={() => onSelectProject(activeProject)}
+            <a
+              href={activeProject.liveUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="callout-action-link"
             >
-              CASE STUDY &#8599;
-            </button>
+              LIVE WEBSITE &#8599;
+            </a>
             <a
               href={activeProject.repoUrl}
               target="_blank"
@@ -190,6 +193,13 @@ export default function ProjectStrand({ onSelectProject }) {
             >
               GITHUB REPO &#8599;
             </a>
+            <button
+              type="button"
+              className="callout-action-btn"
+              onClick={() => onSelectProject(activeProject)}
+            >
+              CASE STUDY
+            </button>
           </div>
         </div>
       </div>

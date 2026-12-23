@@ -18,6 +18,7 @@ export const PROJECTS = [
     discipline: 'WEB APPLICATION',
     year: '2026',
     client: 'Personal Build',
+    liveUrl: 'https://akshit19671.github.io/zenfit/',
     repoUrl: 'https://github.com/Akshit19671/zenfit',
     accent: '#39d5ff',
     shortDesc:
@@ -41,6 +42,7 @@ export const PROJECTS = [
     discipline: 'FULL-STACK',
     year: '2026',
     client: 'Campus & Community',
+    liveUrl: 'https://akshit19671.github.io/event-mate/',
     repoUrl: 'https://github.com/Akshit19671/event-mate',
     accent: '#a855f7',
     shortDesc:
@@ -63,6 +65,7 @@ export const PROJECTS = [
     discipline: 'UX DESIGN',
     year: '2025',
     client: 'Telkom University',
+    liveUrl: 'https://akshit19671.github.io/tel-u-eat/',
     repoUrl: 'https://github.com/Akshit19671/tel-u-eat',
     accent: '#f59e0b',
     shortDesc:
@@ -86,6 +89,7 @@ export const PROJECTS = [
     discipline: 'COMPUTER NETWORKS',
     year: '2025',
     client: 'Networks Capstone',
+    liveUrl: 'https://akshit19671.github.io/network-proxy-suite/',
     repoUrl: 'https://github.com/Akshit19671/network-proxy-suite',
     accent: '#34d399',
     shortDesc:
@@ -108,6 +112,7 @@ export const PROJECTS = [
     discipline: 'AI / SOFT COMPUTING',
     year: '2025',
     client: 'AI Research Study',
+    liveUrl: 'https://akshit19671.github.io/fuzzy-heart-disease-predictor/',
     repoUrl: 'https://github.com/Akshit19671/fuzzy-heart-disease-predictor',
     accent: '#ff4fa3',
     shortDesc:

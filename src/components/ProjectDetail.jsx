@@ -102,7 +102,19 @@ export default function ProjectDetail({ project, onBack, onSelectProject }) {
           <span>04</span>
           <span>LINKS</span>
         </div>
-        <div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="case-repo-link"
+          >
+            <span className="case-repo-title">Visit live website &#8599;</span>
+            <span className="case-repo-sub font-mono">
+              {project.liveUrl.replace('https://', '').toUpperCase()}
+            </span>
+          </a>
+
           <a
             href={project.repoUrl}
             target="_blank"
