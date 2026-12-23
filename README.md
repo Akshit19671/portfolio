@@ -1,0 +1,37 @@
+# Akshit — Developer Portfolio
+
+**Live Website:** [https://akshit19671.github.io/portfolio/](https://akshit19671.github.io/portfolio/)
+
+A modern, responsive personal portfolio built with **React** and **Vite**, showcasing my academic background, technical skills, international exchange experience, and software engineering projects.
+
+## Overview & Features
+
+- **Modern Glassmorphic UI:** Dark/light theme toggle, animated ambient gradient background, scroll-progress indicator, and responsive mobile navigation.
+- **Developer Snapshot Hero:** Highlights key academic metrics (Chitkara University `9.4` CGPA, Telkom University Indonesia Exchange, `5+` projects, `6` core languages) alongside a JSON profile card.
+- **About & Education:** Covers my Bachelor of Computer Applications (BCA) at Chitkara University and International Semester Exchange Program at Telkom University, Indonesia.
+- **Technical Skills Matrix:** Organized across Programming Languages (`C`, `C++`, `Java`, `JavaScript`, `Python`, `SQL`), Web Technologies (`HTML5`, `CSS3`, `React`), AI & Productivity (`Google Gemini API`, `Prompt Engineering`, `ChatGPT`, `Claude`, `GitHub Copilot`), Core CS Concepts, Tools, and Soft Skills.
+- **Interactive Projects Showcase:** Filterable by category (`Web & Full-Stack`, `AI & Data`, `Systems & Networking`, `UX Design`) with click-to-open detail modals for:
+  - **ZenFit** — Responsive fitness web application (BMI calculator, calorie estimator, water tracker)
+  - **Event Mate** — Full-stack event management web application
+  - **Tel-U Eat** — Campus food-ordering mobile app UX design (Telkom University)
+  - **Network Server & Proxy Suite** — Python TCP/HTTP server, UDP echo server, and caching proxy
+  - **Fuzzy Logic Heart Disease Predictor** — Python fuzzy inference system comparing Mamdani and Sugeno models
+- **Quick Contact:** One-click copy for email and phone, direct links to [LinkedIn](https://www.linkedin.com/in/akshit-ror-007969330) and [GitHub](https://github.com/Akshit19671), plus a quick email composer.
+
+## Tech Stack
+
+- **Frontend:** React, Vite, Lucide Icons, Custom CSS3 (Glassmorphism & CSS Variables)
+- **Deployment:** GitHub Pages via GitHub Actions (`.github/workflows/deploy.yml`)
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+To create a production build:
+
+```bash
+npm run build
+```
