@@ -210,7 +210,25 @@ export default function ProjectStrand({ onSelectProject }) {
               CASE STUDY
             </button>
           </div>
+
+          <div className="strand-nav-hint font-mono">
+            <span>SCROLL / &uarr; &darr; TO NAVIGATE &bull; {activeProject.index} / {String(total).padStart(2, '0')}</span>
+          </div>
         </div>
+      </div>
+
+      {/* Right Edge Vertical Strand Dots */}
+      <div className="strand-dots" aria-label="Project selector">
+        {PROJECTS.map((p, idx) => (
+          <button
+            key={p.slug}
+            type="button"
+            className={`strand-dot ${idx === activeIdx ? 'active' : ''}`}
+            onClick={() => { targetRef.current = idx; }}
+            title={`${p.index} ${p.title}`}
+            aria-label={`Jump to ${p.title}`}
+          />
+        ))}
       </div>
     </section>
   );
