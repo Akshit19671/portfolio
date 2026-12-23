@@ -1,188 +1,149 @@
 export const PROFILE = {
   name: 'Akshit',
-  role: 'BCA Scholar & Full-Stack / AI-Assisted Developer',
-  tagline:
-    'Building responsive web apps, intelligent Python systems, and resilient network tools — powered by strong CS fundamentals and modern AI workflows.',
-  summary:
-    'Analytical BCA student (9.4 CGPA) with hands-on experience in C, C++, Java, Python, JavaScript, and SQL, and a strong track record of using AI tools (ChatGPT, Claude, Copilot, Gemini API) to accelerate documentation, requirement analysis, and testing. Selected to represent Chitkara University on an international exchange at Telkom University, Indonesia, delivering team projects in networking, HCI, and AI.',
-  location: 'Himachal Pradesh, India',
+  fullTitle: 'Akshit is a BCA Scholar & Technologist.',
+  subheadline:
+    "I'm a computer applications student (9.4 CGPA), international exchange scholar, and builder. I take ideas from first concept and requirement analysis all the way to finished code.",
   email: 'akshit6002.bca24@chitkarauniversity.edu.in',
   phone: '+91 8607465634',
   linkedin: 'https://www.linkedin.com/in/akshit-ror-007969330',
   github: 'https://github.com/Akshit19671',
-  languages: ['English', 'Hindi'],
+  location: 'Himachal Pradesh, India',
 };
-
-export const STATS = [
-  { label: 'Chitkara CGPA', value: '9.4', accent: 'cyan' },
-  { label: 'Projects Built', value: '5+', accent: 'indigo' },
-  { label: 'Global Exchange', value: 'Indonesia', accent: 'violet' },
-  { label: 'Core Languages', value: '6', accent: 'emerald' },
-];
-
-export const EDUCATION = [
-  {
-    institution: 'Chitkara University, Himachal Pradesh, India',
-    degree: 'Bachelor of Computer Applications (BCA)',
-    metric: 'CGPA: 9.4',
-    highlight: 'Academic Excellence & AI-Accelerated Engineering',
-    description:
-      'Focused on Data Structures & Algorithms, OOP, Operating Systems, Computer Networks, and modern full-stack web development.',
-  },
-  {
-    institution: 'Telkom University, Indonesia',
-    degree: 'International Semester Exchange Program',
-    metric: 'CGPA: 7.8',
-    highlight: 'Global Cross-Cultural Collaboration',
-    description:
-      'Selected to represent Chitkara University in a competitive international exchange. Delivered team projects in Computer Networks, HCI, and AI alongside peers from diverse cultural backgrounds.',
-  },
-];
-
-export const SKILL_CATEGORIES = [
-  {
-    id: 'languages',
-    title: 'Programming Languages',
-    icon: 'Code2',
-    items: ['C', 'C++', 'Java', 'JavaScript', 'Python', 'SQL'],
-  },
-  {
-    id: 'web',
-    title: 'Web Technologies',
-    icon: 'Globe',
-    items: ['HTML5', 'CSS3', 'React', 'Responsive Design', 'UI Prototyping'],
-  },
-  {
-    id: 'ai',
-    title: 'AI & Productivity',
-    icon: 'Sparkles',
-    items: [
-      'Google Gemini API',
-      'Prompt Engineering',
-      'ChatGPT',
-      'Claude',
-      'GitHub Copilot',
-      'AI Automation Tools',
-    ],
-  },
-  {
-    id: 'concepts',
-    title: 'Core CS & Concepts',
-    icon: 'Cpu',
-    items: [
-      'Data Structures & Algorithms',
-      'OOP',
-      'Computer Networks',
-      'Operating Systems',
-      'Agile / SDLC',
-      'Requirement Analysis',
-    ],
-  },
-  {
-    id: 'tools',
-    title: 'Tools & Platforms',
-    icon: 'Wrench',
-    items: ['Git', 'GitHub', 'VS Code', 'Wireshark', 'Linux', 'MS Office'],
-  },
-  {
-    id: 'soft',
-    title: 'Leadership & Soft Skills',
-    icon: 'Users',
-    items: [
-      'Leadership',
-      'Teamwork',
-      'Communication',
-      'Problem Solving',
-      'Adaptability',
-      'Time Management',
-    ],
-  },
-];
-
-export const PROJECT_CATEGORIES = [
-  'All',
-  'Web & Full-Stack',
-  'AI & Data',
-  'Systems & Networking',
-  'UX Design',
-];
 
 export const PROJECTS = [
   {
-    id: 'zenfit',
-    title: 'ZenFit – Fitness Web Application',
-    category: 'Web & Full-Stack',
-    badge: 'Responsive Web App',
-    gradient: 'from-cyan-500/20 via-teal-500/10 to-transparent',
-    accentColor: '#22d3ee',
+    index: '01',
+    slug: 'zenfit',
+    title: 'ZenFit',
+    discipline: 'WEB APPLICATION',
+    year: '2026',
+    client: 'Personal Build',
+    accent: '#39d5ff',
     shortDesc:
-      'A mobile-first fitness web platform featuring an interactive BMI calculator, calorie estimator, and daily water intake tracker.',
+      'A mobile-first fitness web application with a real-time BMI calculator, calorie estimator, and daily water intake tracker.',
+    overview: [
+      'ZenFit was engineered as a fast, zero-friction fitness companion in the browser. Instead of burying health metrics behind sign-up walls, every calculator responds instantaneously as you adjust your inputs.',
+      'Designed mobile-first with clean responsive breakpoints, the interface adapts seamlessly across phones, tablets, and desktop screens while keeping typography legible and controls tactile.',
+    ],
     highlights: [
       'Engineered a fully responsive fitness website using HTML, CSS, and JavaScript.',
-      'Built real-time interactive tools: BMI calculator, calorie estimator, and water intake tracker.',
-      'Designed a mobile-first, user-friendly interface adaptable across all screen sizes.',
+      'Built real-time BMI calculator, daily calorie estimator, and hydration tracker modules.',
+      'Crafted a mobile-first, user-friendly interface adaptable across all screen sizes.',
     ],
     tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI'],
+    visualType: 'pulse',
   },
   {
-    id: 'event-mate',
+    index: '02',
+    slug: 'event-mate',
     title: 'Event Mate',
-    category: 'Web & Full-Stack',
-    badge: 'Full-Stack App',
-    gradient: 'from-indigo-500/20 via-blue-500/10 to-transparent',
-    accentColor: '#818cf8',
+    discipline: 'FULL-STACK',
+    year: '2026',
+    client: 'Campus & Community',
+    accent: '#a855f7',
     shortDesc:
-      'A full-stack event management web application built to simplify planning, coordination, and attendee engagement.',
+      'A full-stack event management web application built to simplify planning, scheduling, and attendee coordination.',
+    overview: [
+      'Organizing multi-session campus events often fragments across spreadsheets and chat threads. Event Mate unifies event creation, schedule coordination, and attendee engagement in one cohesive web app.',
+      'Every interaction was designed to reduce organizer overhead and make discovery effortless for participants.',
+    ],
     highlights: [
-      'Built a full-stack event management web application to streamline planning and coordination.',
-      'Designed an intuitive interface that simplified event organization and boosted user engagement.',
+      'Built a full-stack event management web application to simplify planning and coordination.',
+      'Designed an intuitive interface that streamlined event organization and boosted user engagement.',
     ],
     tech: ['Full-Stack Web', 'JavaScript', 'UI/UX', 'Database'],
+    visualType: 'grid',
   },
   {
-    id: 'tel-u-eat',
-    title: 'Tel-U Eat – Food Ordering Mobile App',
-    category: 'UX Design',
-    badge: 'Telkom University UX',
-    gradient: 'from-amber-500/20 via-orange-500/10 to-transparent',
-    accentColor: '#fbbf24',
+    index: '03',
+    slug: 'tel-u-eat',
+    title: 'Tel-U Eat',
+    discipline: 'UX DESIGN',
+    year: '2025',
+    client: 'Telkom University',
+    accent: '#f59e0b',
     shortDesc:
-      'Led end-to-end UX design for a campus food-ordering app at Telkom University, evolving from wireframes to a 5-screen interactive prototype.',
+      'Led UX design for a campus food-ordering mobile app at Telkom University, Indonesia, from wireframes to a 5-screen interactive prototype.',
+    overview: [
+      'Created during the International Semester Exchange Program at Telkom University, Indonesia, Tel-U Eat tackles peak-hour congestion and ordering friction across campus dining halls.',
+      'Applying user-centered design methodology, I iterated from rapid paper & digital wireframes into a cohesive 5-screen interactive prototype validated with peers.',
+    ],
     highlights: [
-      'Led UX design for a campus food-ordering mobile app during the exchange at Telkom University.',
-      'Iterated from low-fidelity wireframes to a polished 5-screen interactive prototype.',
+      'Led UX design for a campus food-ordering app at Telkom University.',
+      'Iterated from wireframes to a polished 5-screen interactive prototype.',
       'Applied user-centered design methodology to solve real friction points in campus dining.',
     ],
-    tech: ['UX Research', 'Wireframing', 'Interactive Prototyping', 'HCI'],
+    tech: ['UX Research', 'Wireframing', 'Interactive Prototype', 'HCI'],
+    visualType: 'rings',
   },
   {
-    id: 'network-proxy',
-    title: 'Network Server & Proxy Suite',
-    category: 'Systems & Networking',
-    badge: 'Team Capstone',
-    gradient: 'from-emerald-500/20 via-green-500/10 to-transparent',
-    accentColor: '#34d399',
+    index: '04',
+    slug: 'network-proxy-suite',
+    title: 'Network & Proxy Suite',
+    discipline: 'COMPUTER NETWORKS',
+    year: '2025',
+    client: 'Networks Capstone',
+    accent: '#34d399',
     shortDesc:
-      'A Python-based TCP/HTTP web server, UDP echo server, caching proxy server, and dual-mode network client built for Computer Networks.',
+      'A Python-based TCP/HTTP web server, UDP echo server, caching proxy server, and dual-mode network client.',
+    overview: [
+      'Built from the socket layer up without high-level web frameworks, this Computer Networks capstone explores how HTTP, TCP, and UDP behave on the wire.',
+      'Collaborating in a team, we implemented a concurrent TCP/HTTP web server, a low-latency UDP echo server, an HTTP caching proxy, and a dual-mode client to benchmark cache hits.',
+    ],
     highlights: [
       'Engineered a Python-based TCP/HTTP web server, UDP echo server, and caching proxy server.',
       'Built a dual-mode network client and collaborated in a team to implement core networking protocols and caching logic.',
     ],
     tech: ['Python', 'TCP/IP', 'HTTP', 'UDP', 'Caching Proxy'],
+    visualType: 'nodes',
   },
   {
-    id: 'heart-disease-fuzzy',
-    title: 'Fuzzy Logic Heart Disease Predictor',
-    category: 'AI & Data',
-    badge: 'AI / Soft Computing',
-    gradient: 'from-purple-500/20 via-fuchsia-500/10 to-transparent',
-    accentColor: '#c084fc',
+    index: '05',
+    slug: 'fuzzy-heart-predictor',
+    title: 'Fuzzy Heart Predictor',
+    discipline: 'AI / SOFT COMPUTING',
+    year: '2025',
+    client: 'AI Research Study',
+    accent: '#ff4fa3',
     shortDesc:
-      'A fuzzy inference system in Python modeling heart disease risk on the UCI Heart Disease dataset, comparing Mamdani and Sugeno approaches.',
+      'A fuzzy inference system in Python modeling heart disease risk on the UCI Heart Disease dataset, comparing Mamdani and Sugeno models.',
+    overview: [
+      'Medical risk indicators rarely have hard binary thresholds. This project applies fuzzy logic to model heart disease risk continuously across clinical features from the UCI Heart Disease dataset.',
+      'Inside a reproducible Jupyter notebook, both Mamdani and Sugeno fuzzy inference systems were implemented, tuned, and benchmarked side by side.',
+    ],
     highlights: [
       'Built a fuzzy inference system in Python modeling heart disease risk using the UCI Heart Disease dataset.',
       'Implemented and compared Mamdani and Sugeno inference approaches within a Jupyter notebook.',
     ],
     tech: ['Python', 'Fuzzy Logic', 'Jupyter', 'UCI Dataset', 'Mamdani & Sugeno'],
+    visualType: 'wave',
+  },
+];
+
+export const ABOUT_SECTIONS = [
+  {
+    num: '01',
+    title: 'Chitkara University — BCA (9.4 CGPA).',
+    body: 'Currently pursuing a Bachelor of Computer Applications at Chitkara University, Himachal Pradesh, maintaining a 9.4 CGPA with a deep focus on Data Structures & Algorithms, OOP, Operating Systems, and Computer Networks.',
+  },
+  {
+    num: '02',
+    title: 'Telkom University, Indonesia — Global Exchange.',
+    body: 'Selected to represent Chitkara University on a competitive International Semester Exchange Program at Telkom University (7.8 CGPA), delivering cross-cultural team projects in Networking, HCI, and AI.',
+  },
+  {
+    num: '03',
+    title: 'Multi-language engineering, web to systems.',
+    body: 'Hands-on experience across C, C++, Java, Python, JavaScript, and SQL — paired with HTML5, CSS3, and React for responsive interfaces and socket-level Python for networking.',
+  },
+  {
+    num: '04',
+    title: 'AI-accelerated workflows that ship faster.',
+    body: 'Strong track record of using ChatGPT, Claude, GitHub Copilot, Google Gemini API, and Prompt Engineering to accelerate requirement analysis, documentation, and testing.',
+  },
+  {
+    num: '05',
+    title: 'Built with discipline, tools & leadership.',
+    body: 'Grounded in Agile/SDLC, Git, GitHub, VS Code, Wireshark, and Linux — alongside leadership, teamwork, problem solving, and fluency in English and Hindi.',
   },
 ];
