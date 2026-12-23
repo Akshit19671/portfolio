@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ABOUT_SECTIONS, PROFILE } from '../data/portfolioData';
+import { ABOUT_SECTIONS, PROFILE, PROJECTS } from '../data/portfolioData';
 import GlassMark3D from './GlassMark3D';
 
 export default function AboutView({ onBackToWork }) {
@@ -50,10 +50,39 @@ export default function AboutView({ onBackToWork }) {
         </section>
       ))}
 
-      {/* 06 CONTACT */}
+      {/* 06 LIVE WEBSITES */}
       <section className="about-editorial-sec">
         <div className="case-section-label font-mono">
           <span>06</span>
+          <span>LIVE WEBSITES</span>
+        </div>
+        <h2 className="about-sec-title">Shipped &amp; Live Projects.</h2>
+        <div className="about-live-list">
+          {PROJECTS.map((p) => (
+            <div key={p.slug} className="about-live-row">
+              <div>
+                <strong>{p.title}</strong>
+                <div className="font-mono" style={{ fontSize: '0.72rem', color: 'rgba(255,255,255,0.5)' }}>
+                  {p.discipline}
+                </div>
+              </div>
+              <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+                <a href={p.liveUrl} target="_blank" rel="noreferrer" className="copy-pill font-mono" style={{ textDecoration: 'none' }}>
+                  LIVE SITE &#8599;
+                </a>
+                <a href={p.repoUrl} target="_blank" rel="noreferrer" className="copy-pill font-mono" style={{ textDecoration: 'none' }}>
+                  GITHUB &#8599;
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 07 CONTACT */}
+      <section className="about-editorial-sec">
+        <div className="case-section-label font-mono">
+          <span>07</span>
           <span>CONTACT</span>
         </div>
         <h2 className="about-sec-title">Let&apos;s make something together.</h2>
@@ -78,10 +107,10 @@ export default function AboutView({ onBackToWork }) {
         </div>
       </section>
 
-      {/* 07 NEXT / RETURN */}
+      {/* 08 NEXT / RETURN */}
       <section className="about-editorial-sec about-next-sec">
         <div className="case-section-label font-mono">
-          <span>07</span>
+          <span>08</span>
           <span>NEXT</span>
         </div>
         <button type="button" className="about-return-btn" onClick={onBackToWork}>

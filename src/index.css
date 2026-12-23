@@ -390,6 +390,42 @@ body {
   margin-bottom: 24px;
 }
 
+.card-live-badge {
+  color: #39d5ff;
+  text-decoration: none;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(57, 213, 255, 0.35);
+  background: rgba(57, 213, 255, 0.08);
+  transition: all 0.2s;
+}
+
+.card-live-badge:hover {
+  background: #39d5ff;
+  color: #000000;
+}
+
+.about-live-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.about-live-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px 18px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+}
+
 .strand-callout-actions {
   display: flex;
   flex-wrap: wrap;

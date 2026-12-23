@@ -134,6 +134,15 @@ export default function ProjectStrand({ onSelectProject }) {
               <div className="strand-card-inner">
                 <div className="strand-card-top font-mono">
                   <span>{project.index}</span>
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="card-live-badge"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    LIVE &#8599;
+                  </a>
                   <span>{project.year}</span>
                 </div>
 

@@ -18,6 +18,16 @@ A modern, responsive personal portfolio built with **React** and **Vite**, showc
   - [**Fuzzy Logic Heart Disease Predictor**](https://github.com/Akshit19671/fuzzy-heart-disease-predictor) — Python fuzzy inference system comparing Mamdani and Sugeno models
 - **Quick Contact:** One-click copy for email and phone, direct links to [LinkedIn](https://www.linkedin.com/in/akshit-ror-007969330) and [GitHub](https://github.com/Akshit19671), plus a quick email composer.
 
+## Live Projects & Repositories
+
+| Project | Live Website | GitHub Repository |
+| :--- | :--- | :--- |
+| **ZenFit** (Fitness & Nutrition OS) | [Live Site ↗](https://akshit19671.github.io/zenfit/) | [Repo ↗](https://github.com/Akshit19671/zenfit) |
+| **Event Mate** (Event Discovery & Host Studio) | [Live Site ↗](https://akshit19671.github.io/event-mate/) | [Repo ↗](https://github.com/Akshit19671/event-mate) |
+| **Tel-U Eat** (Campus Food Ordering App) | [Live Site ↗](https://akshit19671.github.io/tel-u-eat/) | [Repo ↗](https://github.com/Akshit19671/tel-u-eat) |
+| **Network Server & Proxy Suite** | [Live Site ↗](https://akshit19671.github.io/network-proxy-suite/) | [Repo ↗](https://github.com/Akshit19671/network-proxy-suite) |
+| **Fuzzy Heart Disease Predictor** | [Live Site ↗](https://akshit19671.github.io/fuzzy-heart-disease-predictor/) | [Repo ↗](https://github.com/Akshit19671/fuzzy-heart-disease-predictor) |
+
 ## Tech Stack
 
 - **Frontend:** React, Vite, Lucide Icons, Custom CSS3 (Glassmorphism & CSS Variables)
