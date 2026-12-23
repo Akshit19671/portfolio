@@ -10,12 +10,12 @@ A modern, responsive personal portfolio built with **React** and **Vite**, showc
 - **Developer Snapshot Hero:** Highlights key academic metrics (Chitkara University `9.4` CGPA, Telkom University Indonesia Exchange, `5+` projects, `6` core languages) alongside a JSON profile card.
 - **About & Education:** Covers my Bachelor of Computer Applications (BCA) at Chitkara University and International Semester Exchange Program at Telkom University, Indonesia.
 - **Technical Skills Matrix:** Organized across Programming Languages (`C`, `C++`, `Java`, `JavaScript`, `Python`, `SQL`), Web Technologies (`HTML5`, `CSS3`, `React`), AI & Productivity (`Google Gemini API`, `Prompt Engineering`, `ChatGPT`, `Claude`, `GitHub Copilot`), Core CS Concepts, Tools, and Soft Skills.
-- **Interactive Projects Showcase:** Filterable by category (`Web & Full-Stack`, `AI & Data`, `Systems & Networking`, `UX Design`) with click-to-open detail modals for:
-  - **ZenFit** — Responsive fitness web application (BMI calculator, calorie estimator, water tracker)
-  - **Event Mate** — Full-stack event management web application
-  - **Tel-U Eat** — Campus food-ordering mobile app UX design (Telkom University)
-  - **Network Server & Proxy Suite** — Python TCP/HTTP server, UDP echo server, and caching proxy
-  - **Fuzzy Logic Heart Disease Predictor** — Python fuzzy inference system comparing Mamdani and Sugeno models
+- **Interactive Projects Showcase:** Filterable by category (`Web & Full-Stack`, `AI & Data`, `Systems & Networking`, `UX Design`) with click-to-open detail modals and direct GitHub repository links:
+  - [**ZenFit**](https://github.com/Akshit19671/zenfit) — Responsive fitness web application (BMI calculator, calorie estimator, water tracker)
+  - [**Event Mate**](https://github.com/Akshit19671/event-mate) — Full-stack event management web application
+  - [**Tel-U Eat**](https://github.com/Akshit19671/tel-u-eat) — Campus food-ordering mobile app UX design (Telkom University)
+  - [**Network Server & Proxy Suite**](https://github.com/Akshit19671/network-proxy-suite) — Python TCP/HTTP server, UDP echo server, and caching proxy
+  - [**Fuzzy Logic Heart Disease Predictor**](https://github.com/Akshit19671/fuzzy-heart-disease-predictor) — Python fuzzy inference system comparing Mamdani and Sugeno models
 - **Quick Contact:** One-click copy for email and phone, direct links to [LinkedIn](https://www.linkedin.com/in/akshit-ror-007969330) and [GitHub](https://github.com/Akshit19671), plus a quick email composer.
 
 ## Tech Stack

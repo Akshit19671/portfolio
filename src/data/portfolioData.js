@@ -18,6 +18,7 @@ export const PROJECTS = [
     discipline: 'WEB APPLICATION',
     year: '2026',
     client: 'Personal Build',
+    repoUrl: 'https://github.com/Akshit19671/zenfit',
     accent: '#39d5ff',
     shortDesc:
       'A mobile-first fitness web application with a real-time BMI calculator, calorie estimator, and daily water intake tracker.',
@@ -40,6 +41,7 @@ export const PROJECTS = [
     discipline: 'FULL-STACK',
     year: '2026',
     client: 'Campus & Community',
+    repoUrl: 'https://github.com/Akshit19671/event-mate',
     accent: '#a855f7',
     shortDesc:
       'A full-stack event management web application built to simplify planning, scheduling, and attendee coordination.',
@@ -61,6 +63,7 @@ export const PROJECTS = [
     discipline: 'UX DESIGN',
     year: '2025',
     client: 'Telkom University',
+    repoUrl: 'https://github.com/Akshit19671/tel-u-eat',
     accent: '#f59e0b',
     shortDesc:
       'Led UX design for a campus food-ordering mobile app at Telkom University, Indonesia, from wireframes to a 5-screen interactive prototype.',
@@ -83,6 +86,7 @@ export const PROJECTS = [
     discipline: 'COMPUTER NETWORKS',
     year: '2025',
     client: 'Networks Capstone',
+    repoUrl: 'https://github.com/Akshit19671/network-proxy-suite',
     accent: '#34d399',
     shortDesc:
       'A Python-based TCP/HTTP web server, UDP echo server, caching proxy server, and dual-mode network client.',
@@ -104,6 +108,7 @@ export const PROJECTS = [
     discipline: 'AI / SOFT COMPUTING',
     year: '2025',
     client: 'AI Research Study',
+    repoUrl: 'https://github.com/Akshit19671/fuzzy-heart-disease-predictor',
     accent: '#ff4fa3',
     shortDesc:
       'A fuzzy inference system in Python modeling heart disease risk on the UCI Heart Disease dataset, comparing Mamdani and Sugeno models.',

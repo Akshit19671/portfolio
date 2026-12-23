@@ -174,8 +174,22 @@ export default function ProjectStrand({ onSelectProject }) {
 
           <p className="strand-callout-desc">{activeProject.shortDesc}</p>
 
-          <div className="strand-callout-hint font-mono">
-            <span>SCROLL OR CLICK CARD TO EXPLORE</span>
+          <div className="strand-callout-actions font-mono">
+            <button
+              type="button"
+              className="callout-action-btn"
+              onClick={() => onSelectProject(activeProject)}
+            >
+              CASE STUDY &#8599;
+            </button>
+            <a
+              href={activeProject.repoUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="callout-action-link"
+            >
+              GITHUB REPO &#8599;
+            </a>
           </div>
         </div>
       </div>

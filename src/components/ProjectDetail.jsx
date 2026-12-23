@@ -96,10 +96,31 @@ export default function ProjectDetail({ project, onBack, onSelectProject }) {
         </div>
       </section>
 
-      {/* 04 NEXT PROJECT */}
-      <section className="case-next">
+      {/* 04 LINKS */}
+      <section className="case-section">
         <div className="case-section-label font-mono">
           <span>04</span>
+          <span>LINKS</span>
+        </div>
+        <div>
+          <a
+            href={project.repoUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="case-repo-link"
+          >
+            <span className="case-repo-title">View source on GitHub &#8599;</span>
+            <span className="case-repo-sub font-mono">
+              {project.repoUrl.replace('https://', '').toUpperCase()}
+            </span>
+          </a>
+        </div>
+      </section>
+
+      {/* 05 NEXT PROJECT */}
+      <section className="case-next">
+        <div className="case-section-label font-mono">
+          <span>05</span>
           <span>NEXT PROJECT</span>
         </div>
         <button

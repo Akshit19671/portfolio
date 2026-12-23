@@ -390,10 +390,57 @@ body {
   margin-bottom: 24px;
 }
 
-.strand-callout-hint {
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
-  color: rgba(255, 255, 255, 0.4);
+.strand-callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.callout-action-btn,
+.callout-action-link {
+  appearance: none;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-family: 'Geist Mono', ui-monospace, monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.callout-action-btn:hover,
+.callout-action-link:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.case-repo-link {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.case-repo-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.case-repo-link:hover .case-repo-title {
+  opacity: 0.8;
+}
+
+.case-repo-sub {
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.52);
 }
 
 /* -------------------------------------------
