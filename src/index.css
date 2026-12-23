@@ -69,17 +69,122 @@ h4,
   font-family: 'JetBrains Mono', monospace;
 }
 
-/* Ambient Background */
-.ambient-bg {
+/* Ambient & 3D WebGL Background */
+.webgl-bg {
   position: fixed;
   inset: 0;
   z-index: -1;
+  pointer-events: none;
+}
+
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
   pointer-events: none;
   overflow: hidden;
   background-image:
     linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
   background-size: 48px 48px;
+}
+
+/* 3D Tilt & Specular Spotlight Cards */
+.tilt-3d-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    background-color 0.28s ease,
+    box-shadow 0.28s ease;
+  will-change: transform;
+}
+
+.tilt-3d-card:hover {
+  box-shadow: 0 28px 65px rgba(99, 102, 241, 0.22), var(--shadow-card);
+}
+
+.tilt-spotlight {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  background: radial-gradient(
+    360px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(34, 211, 238, 0.14),
+    rgba(99, 102, 241, 0.06) 45%,
+    transparent 75%
+  );
+  z-index: 1;
+}
+
+.tilt-3d-card:hover .tilt-spotlight {
+  opacity: 1;
+}
+
+.tilt-3d-inner {
+  position: relative;
+  z-index: 2;
+  transform-style: preserve-3d;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.depth-pop {
+  transform: translateZ(24px);
+}
+
+.hero-3d-stage {
+  position: relative;
+  perspective: 1200px;
+}
+
+.floating-3d-pill {
+  position: absolute;
+  z-index: 5;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.35);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  animation: floatBadge 4.5s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.floating-3d-pill.top-right {
+  top: -16px;
+  right: 16px;
+}
+
+.floating-3d-pill.bottom-left {
+  bottom: -16px;
+  left: 16px;
+  animation-delay: -2.2s;
+  color: var(--accent-emerald);
+  border-color: rgba(52, 211, 153, 0.35);
+}
+
+@keyframes floatBadge {
+  from {
+    transform: translateY(0px) translateZ(36px);
+  }
+  to {
+    transform: translateY(-7px) translateZ(48px);
+  }
 }
 
 .orb {

@@ -29,6 +29,8 @@ import {
   SKILL_CATEGORIES,
   STATS,
 } from './data/portfolioData';
+import Space3DBackground from './components/Space3DBackground';
+import Tilt3DCard from './components/Tilt3DCard';
 
 const SKILL_ICONS = {
   Code2,
@@ -121,7 +123,10 @@ export default function App() {
       {/* Scroll progress indicator */}
       <div className="scroll-progress" style={{ width: `${scrollProgress}%` }} />
 
-      {/* Ambient animated background */}
+      {/* Interactive Three.js 3D WebGL Scene */}
+      <Space3DBackground theme={theme} />
+
+      {/* Ambient grid & glow */}
       <div className="ambient-bg" aria-hidden="true">
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -246,67 +251,78 @@ export default function App() {
               </div>
             </div>
 
-            {/* Interactive Developer Terminal Card */}
-            <div className="terminal-card">
-              <div className="terminal-header">
-                <div className="terminal-dots">
-                  <span style={{ background: '#ef4444' }} />
-                  <span style={{ background: '#f59e0b' }} />
-                  <span style={{ background: '#22c55e' }} />
-                </div>
-                <span
-                  className="font-mono"
-                  style={{
-                    fontSize: '0.76rem',
-                    color: '#94a3b8',
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: 6,
-                  }}
-                >
-                  <Terminal size={13} /> akshit.profile.json
-                </span>
+            {/* Interactive 3D Developer Terminal Card */}
+            <div className="hero-3d-stage">
+              <div className="floating-3d-pill top-right">
+                <Sparkles size={14} />
+                <span>3D Interactive</span>
               </div>
-              <pre className="terminal-body">
-                <code>
-                  <span className="t-cmt">// Developer snapshot</span>
-                  {'\n'}
-                  {'{'}
-                  {'\n  '}
-                  <span className="t-key">&quot;name&quot;</span>:{' '}
-                  <span className="t-str">&quot;Akshit&quot;</span>,
-                  {'\n  '}
-                  <span className="t-key">&quot;degree&quot;</span>:{' '}
-                  <span className="t-str">&quot;BCA @ Chitkara Univ.&quot;</span>,
-                  {'\n  '}
-                  <span className="t-key">&quot;cgpa&quot;</span>:{' '}
-                  <span className="t-num">9.4</span>,
-                  {'\n  '}
-                  <span className="t-key">&quot;exchange&quot;</span>:{' '}
-                  <span className="t-str">&quot;Telkom Univ., Indonesia&quot;</span>,
-                  {'\n  '}
-                  <span className="t-key">&quot;stack&quot;</span>: [
-                  <span className="t-str">&quot;React&quot;</span>,{' '}
-                  <span className="t-str">&quot;Python&quot;</span>,{' '}
-                  <span className="t-str">&quot;Java&quot;</span>,{' '}
-                  <span className="t-str">&quot;C++&quot;</span>],
-                  {'\n  '}
-                  <span className="t-key">&quot;aiWorkflow&quot;</span>:{' '}
-                  <span className="t-str">&quot;Gemini API &amp; Copilot&quot;</span>
-                  {'\n'}
-                  {'}'}
-                </code>
-              </pre>
+              <div className="floating-3d-pill bottom-left">
+                <Cpu size={14} />
+                <span>AI &amp; Full-Stack</span>
+              </div>
+
+              <Tilt3DCard className="terminal-card" intensity={8}>
+                <div className="terminal-header">
+                  <div className="terminal-dots">
+                    <span style={{ background: '#ef4444' }} />
+                    <span style={{ background: '#f59e0b' }} />
+                    <span style={{ background: '#22c55e' }} />
+                  </div>
+                  <span
+                    className="font-mono"
+                    style={{
+                      fontSize: '0.76rem',
+                      color: '#94a3b8',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: 6,
+                    }}
+                  >
+                    <Terminal size={13} /> akshit.profile.json
+                  </span>
+                </div>
+                <pre className="terminal-body depth-pop">
+                  <code>
+                    <span className="t-cmt">// Developer snapshot</span>
+                    {'\n'}
+                    {'{'}
+                    {'\n  '}
+                    <span className="t-key">&quot;name&quot;</span>:{' '}
+                    <span className="t-str">&quot;Akshit&quot;</span>,
+                    {'\n  '}
+                    <span className="t-key">&quot;degree&quot;</span>:{' '}
+                    <span className="t-str">&quot;BCA @ Chitkara Univ.&quot;</span>,
+                    {'\n  '}
+                    <span className="t-key">&quot;cgpa&quot;</span>:{' '}
+                    <span className="t-num">9.4</span>,
+                    {'\n  '}
+                    <span className="t-key">&quot;exchange&quot;</span>:{' '}
+                    <span className="t-str">&quot;Telkom Univ., Indonesia&quot;</span>,
+                    {'\n  '}
+                    <span className="t-key">&quot;stack&quot;</span>: [
+                    <span className="t-str">&quot;React&quot;</span>,{' '}
+                    <span className="t-str">&quot;Python&quot;</span>,{' '}
+                    <span className="t-str">&quot;Java&quot;</span>,{' '}
+                    <span className="t-str">&quot;C++&quot;</span>],
+                    {'\n  '}
+                    <span className="t-key">&quot;aiWorkflow&quot;</span>:{' '}
+                    <span className="t-str">&quot;Gemini API &amp; Copilot&quot;</span>
+                    {'\n'}
+                    {'}'}
+                  </code>
+                </pre>
+              </Tilt3DCard>
             </div>
           </div>
 
           {/* Stats Strip */}
           <div className="stats-grid">
             {STATS.map((stat) => (
-              <div key={stat.label} className="glass-card stat-card">
-                <span className="stat-value gradient-text">{stat.value}</span>
+              <Tilt3DCard key={stat.label} className="glass-card stat-card" intensity={9}>
+                <span className="stat-value gradient-text depth-pop">{stat.value}</span>
                 <span className="stat-label">{stat.label}</span>
-              </div>
+              </Tilt3DCard>
             ))}
           </div>
         </section>
@@ -411,8 +427,8 @@ export default function App() {
             {SKILL_CATEGORIES.map((category) => {
               const IconComp = SKILL_ICONS[category.icon] || Code2;
               return (
-                <div key={category.id} className="glass-card skill-card">
-                  <div className="skill-card-head">
+                <Tilt3DCard key={category.id} className="glass-card skill-card" intensity={7}>
+                  <div className="skill-card-head depth-pop">
                     <div className="skill-icon-wrap">
                       <IconComp size={20} />
                     </div>
@@ -427,7 +443,7 @@ export default function App() {
                       </span>
                     ))}
                   </div>
-                </div>
+                </Tilt3DCard>
               );
             })}
           </div>
@@ -462,9 +478,10 @@ export default function App() {
 
           <div className="projects-grid">
             {filteredProjects.map((project) => (
-              <article
+              <Tilt3DCard
                 key={project.id}
                 className="glass-card project-card"
+                intensity={8}
                 onClick={() => setSelectedProject(project)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
@@ -480,7 +497,7 @@ export default function App() {
                     <span className="project-badge">{project.badge}</span>
                     <ExternalLink size={16} color="var(--text-muted)" />
                   </div>
-                  <h3 className="project-title">{project.title}</h3>
+                  <h3 className="project-title depth-pop">{project.title}</h3>
                   <p className="project-desc">{project.shortDesc}</p>
                   <div className="chip-wrap">
                     {project.tech.map((t) => (
@@ -497,7 +514,7 @@ export default function App() {
                     View Details <ArrowUpRight size={15} />
                   </span>
                 </div>
-              </article>
+              </Tilt3DCard>
             ))}
           </div>
         </section>
